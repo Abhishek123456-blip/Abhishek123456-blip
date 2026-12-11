@@ -63,7 +63,7 @@
 
 ### 📫 Connect With Me
 
-- 🌐 **Website:** [mmitec.co.in](https://mmitec.co.in)
+- 🌐 **Website:** [shubhamcommunication.com](https://shubhamcommunication.com/)
 - 📧 **Email:** abhishekia719@gmail.com
 - 💼 **LinkedIn:** [linkedin.com/in/yourprofile](https://linkedin.com/in/yourprofile)
 
